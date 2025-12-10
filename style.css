@@ -1,0 +1,810 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+}
+
+/* FONT TỔNG — hiện đại, đẹp hơn rất nhiều */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: #e5e7eb;
+}
+
+/* TIÊU ĐỀ CHÍNH */
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 52px;
+    color: #f97316;
+    text-shadow: 0 0 18px rgba(0,0,0,0.9);
+    margin-bottom: 16px;
+}
+
+/* TIÊU ĐỀ DANH MỤC */
+.simple-card h3 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: #f97316;
+}
+
+/* ĐOẠN VĂN */
+.hero p,
+.simple-card p {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+/* LOGO CHỮ */
+.logo span {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: 1px;
+    color: #f97316;
+}
+
+/* MENU */
+.nav a {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+/* NÚT */
+.btn,
+.simple-btn {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+}
+
+
+/* NỀN MỜ */
+.bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('Images/bunbo-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px) brightness(0.35);
+    z-index: -2;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.35);
+    z-index: -1;
+}
+
+/* HEADER */
+.header {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 60px;
+    backdrop-filter: blur(6px);
+}
+
+/* LOGO TÔ BÚN 2D + CHỮ GAME INDIE */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo img {
+    height: 64px;
+    width: 64px;
+    border-radius: 18px;
+    object-fit: cover;
+    padding: 4px;
+    background: radial-gradient(circle at 30% 20%, #fde68a, #f97316);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.65);
+}
+
+.logo span {
+    font-weight: 900;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    font-size: 18px;
+    color: #f97316;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+}
+
+/* NAVIGATION */
+.nav a {
+    color: #e5e7eb;
+    text-decoration: none;
+    margin-left: 24px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s;
+    font-size: 14px;
+}
+
+.nav a:hover {
+    background-color: rgba(249, 115, 22, 0.9);
+    color: #0f172a;
+    box-shadow: 0 0 14px rgba(249, 115, 22, 0.7);
+}
+
+/* LAYOUT 3 CỘT: 15% – 70% – 15% */
+.layout-3cols {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    gap: 24px;
+    padding: 30px 60px 70px;
+}
+
+.col-left,
+.col-right {
+    width: 15%;
+    min-width: 150px;
+}
+
+.col-main {
+    width: 70%;
+    background: radial-gradient(circle at top left, rgba(15,23,42,1), rgba(15,23,42,0.92));
+    border-radius: 28px;
+    padding: 28px 32px 32px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.7);
+}
+
+/* QUẢNG CÁO 2 BÊN – DÙNG CHO <a class="ad-box"> */
+.ad-box {
+    display: block;                         /* để thẻ <a> trở thành khối */
+    width: 100%;
+    height: auto;                           /* không phụ thuộc chiều cao cha */
+    min-height: 620px;                      /* đảm bảo banner đủ cao */
+    background-size: cover;
+    background-position: center;
+    border-radius: 24px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.85);
+    text-decoration: none;                  /* bỏ gạch chân link */
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ad-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.95);
+}
+
+/* HERO */
+.hero {
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(148,163,184,0.25);
+    margin-bottom: 22px;
+}
+
+.hero-content {
+    max-width: 640px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin-bottom: 16px;
+    color: #f97316;
+    text-shadow: 0 0 18px rgba(0,0,0,0.9);
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #e5e7eb;
+    text-shadow: 0 0 12px rgba(0,0,0,1);
+    margin-bottom: 26px;
+}
+
+/* NÚT HERO */
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 24px;
+    border-radius: 999px;
+    font-size: 14px;
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.2s;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #facc15, #f97316);
+    color: #1f2933;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 32px rgba(0,0,0,0.7);
+}
+
+.btn-ghost {
+    border: 1px solid #4b5563;
+    color: #e5e7eb;
+    background: rgba(15,23,42,0.7);
+}
+
+.btn-ghost:hover {
+    background: rgba(15,23,42,0.95);
+}
+
+/* 3 DANH MỤC – KHÔNG ẢNH */
+.home-grid.simple {
+    margin-top: 28px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.simple-card {
+    background: rgba(15, 23, 42, 0.98);
+    padding: 20px 18px 22px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.7);
+    text-align: left;
+    border: 1px solid rgba(249, 115, 22, 0.35);
+}
+
+.simple-card h3 {
+    margin: 0 0 10px;
+    color: #f97316;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.simple-card p {
+    margin: 0 0 16px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #e5e7eb;
+}
+
+/* NÚT DẪN TỚI TRANG PHỤ */
+.simple-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background: rgba(249, 115, 22, 0.12);
+    color: #f97316;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    border: 1px solid rgba(249,115,22,0.45);
+    transition: 0.2s ease;
+}
+
+.simple-btn:hover {
+    background: #f97316;
+    color: #0f172a;
+    border-color: #f97316;
+    box-shadow: 0 0 14px rgba(249,115,22,0.7);
+}
+
+/* TRANG CON: Nguồn gốc & Văn hóa */
+.sub-hero {
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(148,163,184,0.3);
+    margin-bottom: 18px;
+}
+
+.sub-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin: 0 0 10px;
+    color: #f97316;
+    text-shadow: 0 0 12px rgba(0,0,0,0.9);
+}
+
+.sub-hero p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* MENU NHỎ TRONG TRANG CON */
+.sub-nav {
+    display: inline-flex;
+    gap: 10px;
+    margin-bottom: 22px;
+    padding: 6px;
+    background: rgba(15,23,42,0.95);
+    border-radius: 999px;
+    border: 1px solid rgba(148,163,184,0.6);
+}
+
+.sub-nav a {
+    padding: 8px 14px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    color: #e5e7eb;
+    transition: 0.2s ease;
+}
+
+.sub-nav a:hover {
+    background: #f97316;
+    color: #0f172a;
+}
+
+/* CÁC MỤC NỘI DUNG TRANG CON */
+.sub-section {
+    margin-bottom: 28px;
+}
+
+.sub-section h2 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 20px;
+    color: #f97316;
+    margin-bottom: 8px;
+}
+
+.sub-section p,
+.sub-section li {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* ẢNH NỘI DUNG CHÍNH (trang nguồn gốc, văn hóa, v.v.) */
+.main-img {
+    width: 100%;
+    max-height: 360px;          /* giới hạn chiều cao ảnh */
+    object-fit: cover;          /* tự crop ảnh cho đầy khung */
+    object-position: center;    /* lấy phần giữa của ảnh */
+    border-radius: 18px;
+    display: block;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.6);
+    margin-bottom: 26px;        /* khoảng cách với nội dung phía dưới */
+}
+
+/* GALLERY ẢNH NHỎ CHO TRANG VĂN HÓA & PHÁT TRIỂN */
+.culture-gallery {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.culture-img {
+    flex: 1;
+    max-height: 220px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.7);
+    display: block;
+}
+/* TIMELINE XU HƯỚNG QUỐC TẾ HÓA */
+.trend-timeline {
+    margin-top: 14px;
+    border-left: 1px solid rgba(148,163,184,0.5);
+    padding-left: 14px;
+}
+
+.timeline-item {
+    margin-bottom: 10px;
+}
+
+.timeline-year {
+    font-size: 13px;
+    font-weight: 600;
+    color: #f97316;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 2px;
+}
+
+.timeline-text {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* BOX DỰ ĐOÁN TƯƠNG LAI */
+.future-box {
+    margin-top: 12px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: rgba(249,115,22,0.08);
+    border: 1px solid rgba(249,115,22,0.6);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.7);
+}
+
+.future-box ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.future-box li {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 6px;
+}
+
+/* GALLERY 3 ẢNH NHỎ CUỐI TRANG XU HƯỚNG */
+.trend-gallery {
+    display: flex;
+    gap: 12px;
+    margin-top: 6px;
+}
+
+.trend-img {
+    flex: 1;
+    max-height: 200px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.75);
+    display: block;
+}
+
+/* BẢNG NGUYÊN LIỆU */
+.ingredients-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.ingredients-table th,
+.ingredients-table td {
+    border: 1px solid rgba(148,163,184,0.5);
+    padding: 8px 10px;
+    text-align: left;
+}
+
+.ingredients-table thead {
+    background: rgba(15,23,42,0.95);
+}
+
+.ingredients-table th {
+    color: #f97316;
+    font-weight: 600;
+}
+
+/* NHÓM NGUYÊN LIỆU */
+.ingredient-groups {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+}
+
+.ingredient-group {
+    background: rgba(15,23,42,0.98);
+    border-radius: 16px;
+    padding: 14px 16px;
+    border: 1px solid rgba(249,115,22,0.35);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.7);
+}
+
+.ingredient-group h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 16px;
+    color: #f97316;
+}
+
+.ingredient-group ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.ingredient-group li {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 4px;
+}
+
+/* GALLERY ẢNH NHỎ NGUYÊN LIỆU */
+.ingredients-gallery {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.ing-img {
+    flex: 1;
+    max-height: 220px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.75);
+    display: block;
+}
+
+.process-timeline {
+    border-left: 2px solid rgba(249,115,22,0.5);
+    padding-left: 14px;
+    margin-top: 12px;
+}
+
+.process-step {
+    margin-bottom: 18px;
+}
+
+.process-step h3 {
+    font-size: 17px;
+    color: #f97316;
+    margin-bottom: 4px;
+    font-weight: 700;
+}
+
+.process-step p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.error-box {
+    background: rgba(249,115,22,0.1);
+    padding: 14px 18px;
+    border-radius: 14px;
+    border: 1px solid rgba(249,115,22,0.5);
+    box-shadow: 0 10px 26px rgba(0,0,0,0.6);
+}
+
+.error-box ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.error-box li {
+    font-size: 14px;
+    margin-bottom: 6px;
+    line-height: 1.6;
+}
+
+/* LAYOUT HÀNG: TIMELINE + ẢNH CHO QUY TRÌNH */
+.process-row {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    margin-top: 12px;
+}
+
+/* TIMELINE CÁC BƯỚC (CHI TIẾT HƠN) */
+.process-timeline {
+    border-left: 2px solid rgba(249,115,22,0.5);
+    padding-left: 14px;
+    flex: 2;
+}
+
+.process-step {
+    margin-bottom: 18px;
+}
+
+.process-step h3 {
+    font-size: 17px;
+    color: #f97316;
+    margin-bottom: 4px;
+    font-weight: 700;
+}
+
+.process-step p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* CỘT ẢNH BÊN PHẢI CHO TỪNG GIAI ĐOẠN */
+.process-photos {
+    flex: 1.4;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.process-img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.75);
+    display: block;
+}
+
+/* BOX LỖI THƯỜNG GẶP (đã dùng ở trang này) */
+.error-box {
+    background: rgba(249,115,22,0.1);
+    padding: 14px 18px;
+    border-radius: 14px;
+    border: 1px solid rgba(249,115,22,0.5);
+    box-shadow: 0 10px 26px rgba(0,0,0,0.6);
+}
+
+.error-box ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.error-box li {
+    font-size: 14px;
+    margin-bottom: 6px;
+    line-height: 1.6;
+}
+
+/* ẢNH ĐẶC BIỆT TRONG TRANG BÍ QUYẾT */
+.special-img {
+    width: 80%;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.7);
+    margin-bottom: 26px;
+}
+
+/* BOX MẸO */
+.tip-box {
+    background: rgba(249,115,22,0.12);
+    padding: 12px 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(249,115,22,0.55);
+    margin-top: 10px;
+    margin-bottom: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+.tip-box ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.tip-box li {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 6px;
+}
+
+/* LƯỚI QUÁN ĂN NGON */
+.place-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 14px;
+}
+
+/* CARD TỪNG QUÁN */
+.place-card {
+    background: rgba(15,23,42,0.98);
+    border-radius: 18px;
+    padding: 14px 16px 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.7);
+    border: 1px solid rgba(249,115,22,0.35);
+}
+
+/* ẢNH QUÁN */
+.place-img-wrap {
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.place-img {
+    width: 100%;
+    max-height: 180px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 14px;
+    display: block;
+    box-shadow: 0 10px 22px rgba(0,0,0,0.75);
+}
+
+/* TAG NHỎ TRÊN ẢNH (Must try, Đậm vị, Lâu năm) */
+.place-tag {
+    position: absolute;
+    bottom: 8px;
+    left: 10px;
+    padding: 4px 10px;
+    font-size: 11px;
+    border-radius: 999px;
+    background: rgba(15,23,42,0.9);
+    color: #f97316;
+    border: 1px solid rgba(249,115,22,0.7);
+}
+
+/* TÊN QUÁN & ĐỊA CHỈ */
+.place-card h3 {
+    margin: 4px 0 4px;
+    font-size: 17px;
+    color: #f97316;
+}
+
+.place-address {
+    font-size: 13px;
+    color: #cbd5f5;
+    margin: 0 0 6px;
+}
+
+/* LAYOUT TỪNG QUÁN DẠNG NGANG */
+.place-horizontal {
+    display: flex;
+    gap: 18px;
+    background: rgba(15,23,42,0.97);
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(249,115,22,0.35);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.7);
+}
+
+.place-h-img {
+    width: 38%;
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.75);
+}
+
+.place-h-content {
+    flex: 1;
+}
+
+.place-h-content h3 {
+    margin: 0 0 6px;
+    color: #f97316;
+    font-size: 20px;
+}
+
+.place-address {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #cbd5f5;
+}
+
+.nav-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+/* Font cho phần quán ăn ngon (3 trang cháu) */
+.place-h-content h3 {
+    font-family: 'Nunito', sans-serif;  /* cùng font với các title khác */
+    font-weight: 700;
+    font-size: 20px;
+    color: #f97316;
+}
+
+.place-h-content p,
+.place-address {
+    font-family: 'Inter', sans-serif;   /* cùng font với body text toàn site */
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* FONT & STYLE CHO 3 TRANG QUÁN ĂN NGON (HN – HUẾ – HCM) */
+.place-horizontal h3 {
+    font-family: 'Nunito', sans-serif;   /* giống các tiêu đề khác */
+    font-weight: 700;
+    font-size: 20px;
+    color: #f97316;
+    margin: 0 0 6px;
+}
+
+.place-horizontal p {
+    font-family: 'Inter', sans-serif;    /* giống body text toàn site */
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0 0 6px;
+}
+
+.place-horizontal .place-address {
+    font-weight: 600;                    /* địa chỉ in đậm nhẹ */
+}
